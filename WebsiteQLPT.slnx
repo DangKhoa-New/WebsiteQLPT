@@ -1,0 +1,6 @@
+<Solution>
+  <Project Path="D:/WebsiteQLPT/qlpt_bl/qlpt_bl.csproj" Id="f0bbdc70-fce3-4c64-ab1c-f5262307ef25" />
+  <Project Path="D:/WebsiteQLPT/qlpt_dal/qlpt_dal.csproj" Id="9210fe8e-ef15-4b3b-b4fe-31e692ff62d6" />
+  <Project Path="D:/WebsiteQLPT/qlpt_dto/qlpt_dto.csproj" Id="5322edf4-86de-4265-b88a-fe0f58e7a24e" />
+  <Project Path="qlpt_web/qlpt_web.csproj" Id="ff6bf4d1-2d1c-480d-a2a1-29db60eb5ef0" />
+</Solution>
